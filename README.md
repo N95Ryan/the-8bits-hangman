@@ -1,6 +1,17 @@
-# The 8Bits Hangman 🎮
+<p align="center">
+  <img alt="The 8Bits Hangman — A retro pixel-art Hangman game." src="assets/the-8bits-hangman-readme-banner.png">
+</p>
 
-A retro pixel-art Hangman game with a React + TypeScript frontend and a Go + Gin REST API.
+<p align="center">
+  <a href="#features-">Features</a> ·
+  <a href="#tech-stack-">Tech stack</a> ·
+  <a href="#getting-started-">Getting started</a> ·
+  <a href="#project-structure">Structure</a> ·
+  <a href="#api-endpoints">API</a> ·
+  <a href="#development">Development</a>
+</p>
+
+**The 8Bits Hangman** is a retro pixel-art Hangman game with a React + TypeScript frontend and a Go + Gin REST API.
 
 ## Features ✨
 
@@ -68,6 +79,7 @@ The API is available at `http://localhost:8080` by default.
 ## Project Structure
 
 ```
+├── assets/         # README assets
 ├── front/          # React + Vite application
 ├── back/           # Go + Gin API
 │   ├── main.go     # Application entry point
